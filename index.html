@@ -2,16 +2,16 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <title>Mijn Website</title>
-  <!-- Hiermee koppel je jouw style.css aan deze pagina -->
+  <title>Mijn Zoekpagina</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Dit vakje pakt de opmaak uit jouw style.css -->
   <div class="search-container-parent">
-    <input type="text" placeholder="Zoeken...">
-    <button>Zoek</button>
+    <form action="https://google.com" method="get">
+      <input type="text" name="q" placeholder="Zoek bijv. bloxd.io...">
+      <button type="submit">Zoek</button>
+    </form>
   </div>
 
 </body>
