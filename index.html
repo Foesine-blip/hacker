@@ -7,7 +7,7 @@
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      margin-top: 80px;
+      margin-top: 100px;
     }
 
     .logo-tekst {
@@ -21,7 +21,6 @@
     .search-container-parent {
       display: flex;
       justify-content: center;
-      margin-bottom: 30px;
     }
 
     input[type="text"] {
@@ -51,17 +50,11 @@
     button:hover {
       background-color: #e8eaed;
     }
-
-    #wereldbol {
-      font-size: 50px;
-      cursor: pointer;
-      user-select: none;
-    }
   </style>
 </head>
 <body>
 
-  <!-- 1. Google-logo in de echte kleuren -->
+  <!-- 1. Google-logo boven de zoekbalk -->
   <div class="logo-tekst">
     <span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span>
   </div>
@@ -74,22 +67,16 @@
     </form>
   </div>
 
-  <!-- 3. De draaiende wereldbol (via JavaScript) -->
-  <div id="wereldbol">🌍</div>
-
+  <!-- 3. JavaScript voor het zoekadres en het tabblad-icoontje -->
   <script>
     // Plakt het juiste zoekadres aan het formulier vast
-    document.getElementById("zoekformulier").action = "https://google.com" + "/search";
+    document.getElementById("zoekformulier").action = "https://www.google.com" + "/search";
 
-    // Laat de wereldbol draaien
-    const bollen = ["🌍", "🌎", "🌏"];
-    let teller = 0;
-    const wereldElement = document.getElementById("wereldbol");
-
-    setInterval(function() {
-      teller = (teller + 1) % bollen.length;
-      wereldElement.textContent = bollen[teller];
-    }, 500);
+    // Verandert het kleine wereldbolletje in het browsertabblad naar het Google-icoon
+    const icoon = document.createElement("link");
+    icoon.rel = "icon";
+    icoon.href = "https://www.google.com" + "/favicon.ico";
+    document.head.appendChild(icoon);
   </script>
 
 </body>
